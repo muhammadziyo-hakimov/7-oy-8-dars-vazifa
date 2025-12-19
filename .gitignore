@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+lib/
+lib64/
+parts/
+var/
+pip-wheel-metadata/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.installed.cfg
+*.egg-info/
+.sqlite3
+
+# Django
+*.log
+local_settings.py  # or whatever your local settings file is named
+.env               # ignore file with environment variables
+db.sqlite3         # ignore the default SQLite database file
+/media/            # ignore user-uploaded media files (can be large, should be handled by a different storage mechanism in production)
+staticfiles/       # ignore collected static files (these are generated during deployment)
+
+# IDE-specific files (optional, can also be set in a global gitignore)
+.vscode/           # VS Code
+.idea/             # PyCharm
+
+# OS-specific files
+.DS_Store          # macOS
+Thumbs.db          # Windows
